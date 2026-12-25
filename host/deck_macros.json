@@ -1,0 +1,11 @@
+[
+  {"id": "refresh", "title": "全集群刷新", "sub": "DEEP SCAN", "accent": "0x38F2D6"},
+  {"id": "notify_pc", "title": "桌面弹窗唤醒", "sub": "NOTIFY PC", "accent": "0x64D2FF"},
+  {"id": "toggle_mute", "title": "主机静音切换", "sub": "AUDIO MUTE", "accent": "0xFFB84D"},
+  {"id": "dgx_probe", "title": "探测算力节点", "sub": "PING SPARK", "accent": "0xB388FF"},
+  {"id": "pomodoro_toggle", "title": "番茄钟 25m", "sub": "FOCUS TIMER", "accent": "0xFF6B81"},
+  {"id": "led_cycle", "title": "切换氛围灯秀", "sub": "22-LED RGB", "accent": "0x4ADE80"},
+  {"id": "snapshot_pc", "title": "生成状态简报", "sub": "SAVE REPORT", "accent": "0x38BDF8"},
+  {"id": "haptic_test", "title": "触觉灯效自检", "sub": "HW TEST", "accent": "0xF59E0B"},
+  {"id": "clear_alerts", "title": "静音/清预警", "sub": "ACK ALL", "accent": "0x94A3B8"}
+]

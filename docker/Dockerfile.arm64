@@ -1,0 +1,21 @@
+# ARM64 Cross-Compilation Toolchain for TRIMUI Brick (Allwinner A133P / glibc <= 2.31 compatible)
+FROM debian:bullseye
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN printf 'deb http://archive.debian.org/debian bullseye main\ndeb http://archive.debian.org/debian-security bullseye-security main\n' > /etc/apt/sources.list \
+    && printf 'Acquire::Check-Valid-Until "false";\n' > /etc/apt/apt.conf.d/99no-check-valid-until \
+    && dpkg --add-architecture arm64 \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends \
+        cmake \
+        ninja-build \
+        pkg-config \
+        file \
+        make \
+        crossbuild-essential-arm64 \
+        libsdl2-dev:arm64 \
+        libsdl2-ttf-dev:arm64 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /work

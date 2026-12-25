@@ -1,0 +1,9 @@
+{
+  "label": "Aether Deck",
+  "label.ch.lang": "Aether AI指挥台",
+  "icon": "",
+  "icontop": "icon.png",
+  "launch": "launch.sh",
+  "description": "60fps Multi-Deck AI Command Center & Neural Playground",
+  "description.ch.lang": "原生60帧多甲板掌上AI指挥台：实时算力/智能体/Stream Deck/22灯RGB/街机"
+}

@@ -1,0 +1,27 @@
+# Build outputs & compiled binaries (prebuilt releases are published on GitHub Releases)
+build/
+build-arm64/
+bundle/aether_deck
+bundle/state.cfg
+bundle/host_ip.txt
+
+# Local environment & Python runtime artifacts
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Host runtime logs & live telemetry snapshots (may contain private session data)
+host/voice_tasks.jsonl
+host/latest_fleet_snapshot.json
+host/agy_dispatch.log
+
+# Local models & verification captures
+models/
+shots/
+
+# OS / Editor files
+.DS_Store
+.vscode/
+*.swp

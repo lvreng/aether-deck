@@ -1,0 +1,4 @@
+# Optional dependencies for real-time local streaming voice transcription (CUDA or CPU).
+# Core telemetry, agent discovery, Stream Deck macros, and conversation browsing use Python 3 stdlib only.
+numpy>=1.24
+faster-whisper>=1.0.0
